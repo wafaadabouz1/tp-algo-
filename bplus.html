@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Visualisation B+ Arbre</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Visualisation d’un B+ Arbre</h2>
+
+    <div>
+      <label>Ordre m:</label>
+      <input type="number" id="order" value="3" min="3" step="2">
+      <label>Clés:</label>
+      <input type="text" id="listValues" placeholder="ex: 10 20 5 ou 10,20,5">
+      <button onclick="createTree()">Créer</button>
+      <button onclick="insertList()">Insérer</button>
+      <button onclick="deleteValue()">Supprimer</button>
+      <button onclick="resetTree()">Réinitialiser</button>
+    </div>
+
+    <div class="status" id="status"></div>
+
+    <canvas id="treeCanvas" width="1200" height="600"></canvas>
+  </div>
+
+  <script src="bplus.js"></script>
+</body>
+</html>
